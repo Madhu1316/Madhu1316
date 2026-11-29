@@ -1,36 +1,37 @@
-# 👋 Hi, I'm Madhu
+# Hi, I'm Madhu 👋
 
-## 💻 Software Developer | Cloud Enthusiast | Problem Solver
+Final-year Electronics and Communication Engineering student building a career in software, with a focus on Python, SQL and Machine Learning. I like turning raw data into something useful, and I'm preparing for fresher software and data roles.
 
-I'm a Electronics And Communications graduate passionate about building reliable, scalable, and impactful software. I enjoy solving real-world problems using code and continuously exploring modern technologies like cloud computing and DevOps.
+## What I'm working on now
+- Learning NumPy, pandas, SQL and data structures and algorithms (daily practice)
+- Building end-to-end data and ML projects and publishing them here
 
----
+## Projects
 
-### 🔍 About Me
+### [Paisabazaar Banking Fraud Analysis](https://github.com/Madhu1316/Paisabazaar-Banking-Fraud-Analysis)
+Analysis of a 100,000-customer banking dataset to identify patterns that can strengthen fraud detection.
+**Tools:** Python, Jupyter Notebook
 
-- 🔭 Currently working on **full-stack development and AWS projects**
-- 🌱 Learning **DevOps tools**, **CI/CD**, and **cloud-native architectures**
-- 👯 Looking to collaborate on **open-source** and **cloud-based projects**
-- 📫 Reach me at: your.email@example.com  
-- 🧾 [Resume](https://github.com/Madhu1316) *(host online if needed)*
+### [FBI Time Series Forecasting](https://github.com/Madhu1316/FBI-Time-Series-Forecasting)
+Forecasts monthly crime incident counts from date, hour and location data, to help plan patrols and resources.
+**Tools:** Python, Jupyter Notebook
 
----
+### Reconfigurable LFSR for VLSI IC Testing (B.Tech mini project)
+Designed a reconfigurable LFSR for IC testing in a team of 3.
+**Tools:** Verilog HDL, Xilinx ISE
 
-### 🛠️ Tech Stack
+## Experience
+- **AIML Virtual Internship**, Labmentix Pvt. Ltd. (1 month)
 
-- **Languages:** Python, Java, JavaScript, HTML, CSS, SQL  
-- **Tools & Frameworks:** Git, AWS, MySQL, React (basic), Node.js (basic)  
-- **Areas of Interest:** Cloud Computing, Backend Development, Automation, Databases
+## Skills
+- **Languages:** Python, SQL
+- **Data and ML:** NumPy, pandas, Matplotlib, scikit-learn *(learning)*
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
+- **Hardware:** Verilog HDL, Xilinx ISE
 
----
-
-### 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Madhu1316&show_icons=true&theme=github_dark)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Madhu1316&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Madhu1316&layout=compact&theme=dark)
+## Connect
+- Email: <your real email>
+- LinkedIn: <your real LinkedIn URL>
 
 ---
 
